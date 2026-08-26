@@ -1,0 +1,7 @@
+{
+  "name": "#(name)",
+  "username": "Jihene",
+  "email": "#(email)",
+  "title": "#(title)",
+  "body": "#(body)"
+}
